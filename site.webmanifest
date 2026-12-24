@@ -1,0 +1,13 @@
+{
+  "name": "Pathivada Sai Teja | Software Engineer",
+  "short_name": "Sai Teja",
+  "description": "Portfolio of Pathivada Sai Teja, Software Engineer, Full-Stack and AI/ML Engineer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f2ec",
+  "theme_color": "#f5f2ec",
+  "icons": [
+    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
