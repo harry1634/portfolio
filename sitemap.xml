@@ -2,12 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://YOUR-DOMAIN/</loc>
+    <loc>https://pathivada-sai-teja.vercel.app/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://YOUR-DOMAIN/assets/sai-teja.jpg</image:loc>
+      <image:loc>https://pathivada-sai-teja.vercel.app/assets/sai-teja.jpg</image:loc>
       <image:title>Pathivada Sai Teja, Software Engineer</image:title>
     </image:image>
   </url>
